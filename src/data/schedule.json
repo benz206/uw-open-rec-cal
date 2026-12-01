@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T21:21:51.248Z",
+  "generatedAt": "2026-12-01T02:12:36.257Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -3362,7 +3362,7 @@
         {
           "id": "f966b35d-96ad-4897-97c4-dd6eac9f1f1e",
           "name": "Winter 2027",
-          "hasOfferings": false
+          "hasOfferings": true
         }
       ],
       "sessions": [
@@ -5197,7 +5197,7 @@
           "id": "open-rec-basketball-2026-12-04-0600-cif-gym-1",
           "date": "2026-12-04",
           "start": "06:00",
-          "end": "14:30",
+          "end": "12:30",
           "location": "CIF Gym 1",
           "status": "scheduled",
           "semester": "Fall 2026"
@@ -5210,6 +5210,15 @@
           "location": "PAC Main Gym",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-04-1400-pac-main-gym",
+          "date": "2026-12-04",
+          "start": "14:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
         },
         {
           "id": "open-rec-basketball-2026-12-05-1930-pac-main-gym",
@@ -15238,15 +15247,6 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-volleyball-2026-12-02-1930-cif-gym-2",
-          "date": "2026-12-02",
-          "start": "19:30",
-          "end": "21:00",
-          "location": "CIF Gym 2",
-          "status": "scheduled",
-          "semester": "Fall 2026"
-        },
-        {
           "id": "open-rec-volleyball-2026-12-03-0600-cif-gym-2",
           "date": "2026-12-03",
           "start": "06:00",
@@ -15268,7 +15268,7 @@
           "id": "open-rec-volleyball-2026-12-04-0600-cif-gym-2",
           "date": "2026-12-04",
           "start": "06:00",
-          "end": "12:30",
+          "end": "12:00",
           "location": "CIF Gym 2",
           "status": "scheduled",
           "semester": "Fall 2026"
