@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:39:54.528Z",
+  "generatedAt": "2026-12-03T07:29:18.203Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -3353,6 +3353,42 @@
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-07-0600-cif-gym-2",
+          "date": "2027-01-07",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-08-0900-cif-gym-2",
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "18:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-09-1200-pac-small-gym",
+          "date": "2027-01-09",
+          "start": "12:00",
+          "end": "22:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-10-0900-pac-small-gym",
+          "date": "2027-01-10",
+          "start": "09:00",
+          "end": "22:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
         }
       ]
     },
@@ -5194,15 +5230,6 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-basketball-2026-12-03-0600-pac-main-gym",
-          "date": "2026-12-03",
-          "start": "06:00",
-          "end": "08:00",
-          "location": "PAC Main Gym",
-          "status": "scheduled",
-          "semester": "Fall 2026"
-        },
-        {
           "id": "open-rec-basketball-2026-12-03-1800-pac-main-gym",
           "date": "2026-12-03",
           "start": "18:00",
@@ -5217,15 +5244,6 @@
           "start": "06:00",
           "end": "12:30",
           "location": "CIF Gym 1",
-          "status": "scheduled",
-          "semester": "Fall 2026"
-        },
-        {
-          "id": "open-rec-basketball-2026-12-04-0600-pac-main-gym",
-          "date": "2026-12-04",
-          "start": "06:00",
-          "end": "08:00",
-          "location": "PAC Main Gym",
           "status": "scheduled",
           "semester": "Fall 2026"
         },
@@ -5318,6 +5336,96 @@
           "location": "CIF Gym 1",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-04-1730-cif-gym-3",
+          "date": "2027-01-04",
+          "start": "17:30",
+          "end": "22:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-05-0600-cif-gym-3",
+          "date": "2027-01-05",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-09-2030-pac-main-gym",
+          "date": "2027-01-09",
+          "start": "20:30",
+          "end": "22:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-10-0900-pac-main-gym",
+          "date": "2027-01-10",
+          "start": "09:00",
+          "end": "22:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-11-0600-cif-gym-3",
+          "date": "2027-01-11",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-12-0600-cif-gym-3",
+          "date": "2027-01-12",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-13-0600-cif-gym-3",
+          "date": "2027-01-13",
+          "start": "06:00",
+          "end": "18:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-13-2030-cif-gym-3",
+          "date": "2027-01-13",
+          "start": "20:30",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-14-0600-cif-gym-3",
+          "date": "2027-01-14",
+          "start": "06:00",
+          "end": "00:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-15-0600-cif-gym-3",
+          "date": "2027-01-15",
+          "start": "06:00",
+          "end": "19:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
         }
       ]
     },
@@ -10589,12 +10697,12 @@
         {
           "id": "f966b35d-96ad-4897-97c4-dd6eac9f1f1e",
           "name": "Winter 2027",
-          "hasOfferings": false
+          "hasOfferings": true
         }
       ],
       "sessions": [
         {
-          "id": "open-rec-pickleball-2026-09-09-0830",
+          "id": "open-rec-pickleball-2026-09-09-0830-cif-gym-3",
           "date": "2026-09-09",
           "start": "08:30",
           "end": "12:00",
@@ -10603,7 +10711,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-09-1300",
+          "id": "open-rec-pickleball-2026-09-09-1300-cif-gym-3",
           "date": "2026-09-09",
           "start": "13:00",
           "end": "17:30",
@@ -10612,7 +10720,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-09-2100",
+          "id": "open-rec-pickleball-2026-09-09-2100-cif-gym-3",
           "date": "2026-09-09",
           "start": "21:00",
           "end": "00:00",
@@ -10621,7 +10729,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-13-1330",
+          "id": "open-rec-pickleball-2026-09-13-1330-cif-gym-3",
           "date": "2026-09-13",
           "start": "13:30",
           "end": "17:00",
@@ -10630,7 +10738,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-13-1900",
+          "id": "open-rec-pickleball-2026-09-13-1900-cif-gym-3",
           "date": "2026-09-13",
           "start": "19:00",
           "end": "00:30",
@@ -10639,7 +10747,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-14-0600",
+          "id": "open-rec-pickleball-2026-09-14-0600-cif-gym-3",
           "date": "2026-09-14",
           "start": "06:00",
           "end": "17:30",
@@ -10648,7 +10756,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-14-2100",
+          "id": "open-rec-pickleball-2026-09-14-2100-cif-gym-3",
           "date": "2026-09-14",
           "start": "21:00",
           "end": "00:30",
@@ -10657,7 +10765,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-16-0600",
+          "id": "open-rec-pickleball-2026-09-16-0600-cif-gym-3",
           "date": "2026-09-16",
           "start": "06:00",
           "end": "12:00",
@@ -10666,7 +10774,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-16-1300",
+          "id": "open-rec-pickleball-2026-09-16-1300-cif-gym-3",
           "date": "2026-09-16",
           "start": "13:00",
           "end": "17:30",
@@ -10675,7 +10783,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-20-2100",
+          "id": "open-rec-pickleball-2026-09-20-2100-cif-gym-3",
           "date": "2026-09-20",
           "start": "21:00",
           "end": "00:30",
@@ -10684,7 +10792,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-21-0600",
+          "id": "open-rec-pickleball-2026-09-21-0600-cif-gym-3",
           "date": "2026-09-21",
           "start": "06:00",
           "end": "17:30",
@@ -10693,7 +10801,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-23-0600",
+          "id": "open-rec-pickleball-2026-09-23-0600-cif-gym-3",
           "date": "2026-09-23",
           "start": "06:00",
           "end": "12:00",
@@ -10702,7 +10810,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-23-1300",
+          "id": "open-rec-pickleball-2026-09-23-1300-cif-gym-3",
           "date": "2026-09-23",
           "start": "13:00",
           "end": "17:30",
@@ -10711,7 +10819,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-23-2100",
+          "id": "open-rec-pickleball-2026-09-23-2100-cif-gym-3",
           "date": "2026-09-23",
           "start": "21:00",
           "end": "00:30",
@@ -10720,7 +10828,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-27-2100",
+          "id": "open-rec-pickleball-2026-09-27-2100-cif-gym-3",
           "date": "2026-09-27",
           "start": "21:00",
           "end": "00:30",
@@ -10729,7 +10837,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-28-0600",
+          "id": "open-rec-pickleball-2026-09-28-0600-cif-gym-3",
           "date": "2026-09-28",
           "start": "06:00",
           "end": "17:30",
@@ -10738,7 +10846,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-29-0600",
+          "id": "open-rec-pickleball-2026-09-29-0600-cif-gym-3",
           "date": "2026-09-29",
           "start": "06:00",
           "end": "17:00",
@@ -10747,7 +10855,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-30-0600",
+          "id": "open-rec-pickleball-2026-09-30-0600-cif-gym-3",
           "date": "2026-09-30",
           "start": "06:00",
           "end": "12:00",
@@ -10756,7 +10864,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-30-1300",
+          "id": "open-rec-pickleball-2026-09-30-1300-cif-gym-3",
           "date": "2026-09-30",
           "start": "13:00",
           "end": "17:30",
@@ -10765,7 +10873,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-09-30-2100",
+          "id": "open-rec-pickleball-2026-09-30-2100-cif-gym-3",
           "date": "2026-09-30",
           "start": "21:00",
           "end": "00:30",
@@ -10774,7 +10882,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-01-0600",
+          "id": "open-rec-pickleball-2026-10-01-0600-cif-gym-3",
           "date": "2026-10-01",
           "start": "06:00",
           "end": "19:30",
@@ -10783,7 +10891,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-05-0600",
+          "id": "open-rec-pickleball-2026-10-05-0600-cif-gym-3",
           "date": "2026-10-05",
           "start": "06:00",
           "end": "17:00",
@@ -10792,7 +10900,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-07-1330",
+          "id": "open-rec-pickleball-2026-10-07-1330-cif-gym-3",
           "date": "2026-10-07",
           "start": "13:30",
           "end": "17:00",
@@ -10801,7 +10909,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-07-2130",
+          "id": "open-rec-pickleball-2026-10-07-2130-cif-gym-3",
           "date": "2026-10-07",
           "start": "21:30",
           "end": "00:00",
@@ -10810,7 +10918,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-14-1400",
+          "id": "open-rec-pickleball-2026-10-14-1400-cif-gym-3",
           "date": "2026-10-14",
           "start": "14:00",
           "end": "17:00",
@@ -10819,7 +10927,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-14-2130",
+          "id": "open-rec-pickleball-2026-10-14-2130-cif-gym-3",
           "date": "2026-10-14",
           "start": "21:30",
           "end": "00:30",
@@ -10828,7 +10936,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-19-0900",
+          "id": "open-rec-pickleball-2026-10-19-0900-cif-gym-3",
           "date": "2026-10-19",
           "start": "09:00",
           "end": "11:30",
@@ -10837,7 +10945,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-19-1430",
+          "id": "open-rec-pickleball-2026-10-19-1430-cif-gym-3",
           "date": "2026-10-19",
           "start": "14:30",
           "end": "19:00",
@@ -10846,7 +10954,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-21-0900",
+          "id": "open-rec-pickleball-2026-10-21-0900-cif-gym-3",
           "date": "2026-10-21",
           "start": "09:00",
           "end": "12:00",
@@ -10855,7 +10963,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-21-1400",
+          "id": "open-rec-pickleball-2026-10-21-1400-cif-gym-3",
           "date": "2026-10-21",
           "start": "14:00",
           "end": "17:00",
@@ -10864,7 +10972,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-26-0900",
+          "id": "open-rec-pickleball-2026-10-26-0900-cif-gym-3",
           "date": "2026-10-26",
           "start": "09:00",
           "end": "11:30",
@@ -10873,7 +10981,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-26-1430",
+          "id": "open-rec-pickleball-2026-10-26-1430-cif-gym-3",
           "date": "2026-10-26",
           "start": "14:30",
           "end": "15:30",
@@ -10882,7 +10990,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-28-0600",
+          "id": "open-rec-pickleball-2026-10-28-0600-cif-gym-3",
           "date": "2026-10-28",
           "start": "06:00",
           "end": "12:00",
@@ -10891,7 +10999,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-28-1300",
+          "id": "open-rec-pickleball-2026-10-28-1300-cif-gym-3",
           "date": "2026-10-28",
           "start": "13:00",
           "end": "15:30",
@@ -10900,7 +11008,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-10-28-2100",
+          "id": "open-rec-pickleball-2026-10-28-2100-cif-gym-3",
           "date": "2026-10-28",
           "start": "21:00",
           "end": "00:30",
@@ -10909,7 +11017,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-02-0600",
+          "id": "open-rec-pickleball-2026-11-02-0600-cif-gym-3",
           "date": "2026-11-02",
           "start": "06:00",
           "end": "17:30",
@@ -10918,7 +11026,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-04-0600",
+          "id": "open-rec-pickleball-2026-11-04-0600-cif-gym-3",
           "date": "2026-11-04",
           "start": "06:00",
           "end": "12:00",
@@ -10927,7 +11035,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-04-1300",
+          "id": "open-rec-pickleball-2026-11-04-1300-cif-gym-3",
           "date": "2026-11-04",
           "start": "13:00",
           "end": "17:30",
@@ -10936,7 +11044,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-04-2100",
+          "id": "open-rec-pickleball-2026-11-04-2100-cif-gym-3",
           "date": "2026-11-04",
           "start": "21:00",
           "end": "00:30",
@@ -10945,7 +11053,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-09-0600",
+          "id": "open-rec-pickleball-2026-11-09-0600-cif-gym-3",
           "date": "2026-11-09",
           "start": "06:00",
           "end": "17:30",
@@ -10954,7 +11062,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-11-0600",
+          "id": "open-rec-pickleball-2026-11-11-0600-cif-gym-3",
           "date": "2026-11-11",
           "start": "06:00",
           "end": "12:00",
@@ -10963,7 +11071,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-11-1300",
+          "id": "open-rec-pickleball-2026-11-11-1300-cif-gym-3",
           "date": "2026-11-11",
           "start": "13:00",
           "end": "17:30",
@@ -10972,7 +11080,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-11-2130",
+          "id": "open-rec-pickleball-2026-11-11-2130-cif-gym-3",
           "date": "2026-11-11",
           "start": "21:30",
           "end": "00:30",
@@ -10981,7 +11089,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-16-0600",
+          "id": "open-rec-pickleball-2026-11-16-0600-cif-gym-3",
           "date": "2026-11-16",
           "start": "06:00",
           "end": "17:30",
@@ -10990,7 +11098,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-18-0600",
+          "id": "open-rec-pickleball-2026-11-18-0600-cif-gym-3",
           "date": "2026-11-18",
           "start": "06:00",
           "end": "12:00",
@@ -10999,7 +11107,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-18-1300",
+          "id": "open-rec-pickleball-2026-11-18-1300-cif-gym-3",
           "date": "2026-11-18",
           "start": "13:00",
           "end": "17:30",
@@ -11008,7 +11116,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-18-2100",
+          "id": "open-rec-pickleball-2026-11-18-2100-cif-gym-3",
           "date": "2026-11-18",
           "start": "21:00",
           "end": "00:30",
@@ -11017,7 +11125,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-23-0600",
+          "id": "open-rec-pickleball-2026-11-23-0600-cif-gym-3",
           "date": "2026-11-23",
           "start": "06:00",
           "end": "15:30",
@@ -11026,7 +11134,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-23-2100",
+          "id": "open-rec-pickleball-2026-11-23-2100-cif-gym-3",
           "date": "2026-11-23",
           "start": "21:00",
           "end": "00:30",
@@ -11035,7 +11143,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-25-0600",
+          "id": "open-rec-pickleball-2026-11-25-0600-cif-gym-3",
           "date": "2026-11-25",
           "start": "06:00",
           "end": "12:00",
@@ -11044,7 +11152,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-25-1300",
+          "id": "open-rec-pickleball-2026-11-25-1300-cif-gym-3",
           "date": "2026-11-25",
           "start": "13:00",
           "end": "17:30",
@@ -11053,7 +11161,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-25-2100",
+          "id": "open-rec-pickleball-2026-11-25-2100-cif-gym-3",
           "date": "2026-11-25",
           "start": "21:00",
           "end": "00:30",
@@ -11062,7 +11170,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-11-30-0600",
+          "id": "open-rec-pickleball-2026-11-30-0600-cif-gym-3",
           "date": "2026-11-30",
           "start": "06:00",
           "end": "17:00",
@@ -11071,7 +11179,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-02-0600",
+          "id": "open-rec-pickleball-2026-12-02-0600-cif-gym-3",
           "date": "2026-12-02",
           "start": "06:00",
           "end": "12:00",
@@ -11080,7 +11188,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-02-1300",
+          "id": "open-rec-pickleball-2026-12-02-1300-cif-gym-3",
           "date": "2026-12-02",
           "start": "13:00",
           "end": "17:30",
@@ -11089,7 +11197,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-02-2230",
+          "id": "open-rec-pickleball-2026-12-02-2230-cif-gym-3",
           "date": "2026-12-02",
           "start": "22:30",
           "end": "00:00",
@@ -11098,7 +11206,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-07-1130",
+          "id": "open-rec-pickleball-2026-12-07-1130-cif-gym-3",
           "date": "2026-12-07",
           "start": "11:30",
           "end": "12:30",
@@ -11107,7 +11215,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-07-2100",
+          "id": "open-rec-pickleball-2026-12-07-2100-cif-gym-3",
           "date": "2026-12-07",
           "start": "21:00",
           "end": "00:30",
@@ -11116,7 +11224,7 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-09-1430",
+          "id": "open-rec-pickleball-2026-12-09-1430-cif-gym-3",
           "date": "2026-12-09",
           "start": "14:30",
           "end": "17:30",
@@ -11125,13 +11233,31 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-09-2100",
+          "id": "open-rec-pickleball-2026-12-09-2100-cif-gym-3",
           "date": "2026-12-09",
           "start": "21:00",
           "end": "00:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-04-0600-cif-gym-2",
+          "date": "2027-01-04",
+          "start": "06:00",
+          "end": "17:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-04-1900-cif-gym-2",
+          "date": "2027-01-04",
+          "start": "19:00",
+          "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
         }
       ]
     },
@@ -14324,7 +14450,7 @@
         {
           "id": "f966b35d-96ad-4897-97c4-dd6eac9f1f1e",
           "name": "Winter 2027",
-          "hasOfferings": false
+          "hasOfferings": true
         }
       ],
       "sessions": [
@@ -15434,6 +15560,24 @@
           "location": "CIF Gym 2",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-06-0600-cif-gym-1",
+          "date": "2027-01-06",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-08-0900-cif-gym-1",
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "18:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
         }
       ]
     },
