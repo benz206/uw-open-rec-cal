@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:58:05.010Z",
+  "generatedAt": "2026-12-04T20:53:48.317Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -3226,7 +3226,7 @@
           "end": "18:00",
           "location": "CIF Gym 3",
           "status": "scheduled",
-          "semester": "Fall 2026"
+          "semester": "Winter 2027"
         },
         {
           "id": "open-rec-badminton-2026-12-04-2130-pac-small-gym",
@@ -3277,7 +3277,7 @@
           "id": "open-rec-badminton-2026-12-08-1130-cif-gym-3",
           "date": "2026-12-08",
           "start": "11:30",
-          "end": "12:30",
+          "end": "14:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Fall 2026"
@@ -3295,15 +3295,6 @@
           "id": "open-rec-badminton-2026-12-10-1130-cif-gym-3",
           "date": "2026-12-10",
           "start": "11:30",
-          "end": "12:30",
-          "location": "CIF Gym 3",
-          "status": "scheduled",
-          "semester": "Fall 2026"
-        },
-        {
-          "id": "open-rec-badminton-2026-12-10-1430-cif-gym-3",
-          "date": "2026-12-10",
-          "start": "14:30",
           "end": "17:00",
           "location": "CIF Gym 3",
           "status": "scheduled",
@@ -3331,16 +3322,7 @@
           "id": "open-rec-badminton-2026-12-11-1130-cif-gym-3",
           "date": "2026-12-11",
           "start": "11:30",
-          "end": "12:30",
-          "location": "CIF Gym 3",
-          "status": "scheduled",
-          "semester": "Fall 2026"
-        },
-        {
-          "id": "open-rec-badminton-2026-12-11-1430-cif-gym-3",
-          "date": "2026-12-11",
-          "start": "14:30",
-          "end": "17:30",
+          "end": "18:00",
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -3358,6 +3340,87 @@
           "id": "open-rec-badminton-2026-12-12-1630-cif-gym-3",
           "date": "2026-12-12",
           "start": "16:30",
+          "end": "22:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-13-1900-cif-gym-3",
+          "date": "2026-12-13",
+          "start": "19:00",
+          "end": "22:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-15-1130-cif-gym-3",
+          "date": "2026-12-15",
+          "start": "11:30",
+          "end": "17:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-15-2130-cif-gym-3",
+          "date": "2026-12-15",
+          "start": "21:30",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-17-1130-cif-gym-3",
+          "date": "2026-12-17",
+          "start": "11:30",
+          "end": "19:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-17-2130-cif-gym-3",
+          "date": "2026-12-17",
+          "start": "21:30",
+          "end": "00:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-18-0600-cif-gym-3",
+          "date": "2026-12-18",
+          "start": "06:00",
+          "end": "08:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-18-1130-cif-gym-3",
+          "date": "2026-12-18",
+          "start": "11:30",
+          "end": "17:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-18-2030-cif-gym-3",
+          "date": "2026-12-18",
+          "start": "20:30",
+          "end": "00:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-19-0900-cif-gym-3",
+          "date": "2026-12-19",
+          "start": "09:00",
           "end": "22:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
@@ -5257,9 +5320,9 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-basketball-2026-12-04-1400-pac-main-gym",
+          "id": "open-rec-basketball-2026-12-04-1000-pac-main-gym",
           "date": "2026-12-04",
-          "start": "14:00",
+          "start": "10:00",
           "end": "00:30",
           "location": "PAC Main Gym",
           "status": "scheduled",
@@ -5271,6 +5334,15 @@
           "start": "19:30",
           "end": "00:00",
           "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-06-0900-cif-gym-2",
+          "date": "2026-12-06",
+          "start": "09:00",
+          "end": "11:30",
+          "location": "CIF Gym 2",
           "status": "scheduled",
           "semester": "Fall 2026"
         },
@@ -5341,6 +5413,141 @@
           "id": "open-rec-basketball-2026-12-12-1630-cif-gym-1",
           "date": "2026-12-12",
           "start": "16:30",
+          "end": "22:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-13-1900-cif-gym-1",
+          "date": "2026-12-13",
+          "start": "19:00",
+          "end": "22:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-14-0600-cif-gym-1",
+          "date": "2026-12-14",
+          "start": "06:00",
+          "end": "19:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-14-2130-cif-gym-1",
+          "date": "2026-12-14",
+          "start": "21:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-15-0600-cif-gym-1",
+          "date": "2026-12-15",
+          "start": "06:00",
+          "end": "11:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-15-1330-cif-gym-1",
+          "date": "2026-12-15",
+          "start": "13:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-16-0600-cif-gym-1",
+          "date": "2026-12-16",
+          "start": "06:00",
+          "end": "11:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-16-1130-cif-gym-2",
+          "date": "2026-12-16",
+          "start": "11:30",
+          "end": "18:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-16-1430-cif-gym-1",
+          "date": "2026-12-16",
+          "start": "14:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-17-0600-cif-gym-1",
+          "date": "2026-12-17",
+          "start": "06:00",
+          "end": "10:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-17-1230-cif-gym-1",
+          "date": "2026-12-17",
+          "start": "12:30",
+          "end": "15:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-17-1730-cif-gym-1",
+          "date": "2026-12-17",
+          "start": "17:30",
+          "end": "18:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-17-2100-cif-gym-1",
+          "date": "2026-12-17",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-18-0600-cif-gym-1",
+          "date": "2026-12-18",
+          "start": "06:00",
+          "end": "00:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-19-0900-cif-gym-1",
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "17:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-19-2100-cif-gym-1",
+          "date": "2026-12-19",
+          "start": "21:00",
           "end": "22:30",
           "location": "CIF Gym 1",
           "status": "scheduled",
@@ -11218,7 +11425,7 @@
           "id": "open-rec-pickleball-2026-12-07-1130-cif-gym-3",
           "date": "2026-12-07",
           "start": "11:30",
-          "end": "12:30",
+          "end": "14:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Fall 2026"
@@ -11233,9 +11440,9 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-09-1430-cif-gym-3",
+          "id": "open-rec-pickleball-2026-12-09-1300-cif-gym-3",
           "date": "2026-12-09",
-          "start": "14:30",
+          "start": "13:00",
           "end": "17:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
@@ -11245,6 +11452,42 @@
           "id": "open-rec-pickleball-2026-12-09-2100-cif-gym-3",
           "date": "2026-12-09",
           "start": "21:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-pickleball-2026-12-14-1130-cif-gym-3",
+          "date": "2026-12-14",
+          "start": "11:30",
+          "end": "16:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-pickleball-2026-12-14-2100-cif-gym-3",
+          "date": "2026-12-14",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-pickleball-2026-12-16-1300-cif-gym-3",
+          "date": "2026-12-16",
+          "start": "13:00",
+          "end": "17:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-pickleball-2026-12-16-1900-cif-gym-3",
+          "date": "2026-12-16",
+          "start": "19:00",
           "end": "00:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
@@ -15553,9 +15796,9 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-volleyball-2026-12-11-2100-cif-gym-2",
+          "id": "open-rec-volleyball-2026-12-11-2030-cif-gym-2",
           "date": "2026-12-11",
-          "start": "21:00",
+          "start": "20:30",
           "end": "00:00",
           "location": "CIF Gym 2",
           "status": "scheduled",
@@ -15565,6 +15808,132 @@
           "id": "open-rec-volleyball-2026-12-12-1630-cif-gym-2",
           "date": "2026-12-12",
           "start": "16:30",
+          "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-13-1830-cif-gym-2",
+          "date": "2026-12-13",
+          "start": "18:30",
+          "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-14-0600-cif-gym-2",
+          "date": "2026-12-14",
+          "start": "06:00",
+          "end": "08:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-14-1130-cif-gym-2",
+          "date": "2026-12-14",
+          "start": "11:30",
+          "end": "16:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-14-1930-cif-gym-2",
+          "date": "2026-12-14",
+          "start": "19:30",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-15-0600-cif-gym-2",
+          "date": "2026-12-15",
+          "start": "06:00",
+          "end": "08:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-15-1130-cif-gym-2",
+          "date": "2026-12-15",
+          "start": "11:30",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-16-0600-cif-gym-2",
+          "date": "2026-12-16",
+          "start": "06:00",
+          "end": "08:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-16-2100-cif-gym-2",
+          "date": "2026-12-16",
+          "start": "21:00",
+          "end": "00:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-17-0600-cif-gym-2",
+          "date": "2026-12-17",
+          "start": "06:00",
+          "end": "08:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-17-1130-cif-gym-2",
+          "date": "2026-12-17",
+          "start": "11:30",
+          "end": "15:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-17-1930-cif-gym-2",
+          "date": "2026-12-17",
+          "start": "19:30",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-18-0600-cif-gym-2",
+          "date": "2026-12-18",
+          "start": "06:00",
+          "end": "18:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-18-2100-cif-gym-2",
+          "date": "2026-12-18",
+          "start": "21:00",
+          "end": "00:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-19-0900-cif-gym-2",
+          "date": "2026-12-19",
+          "start": "09:00",
           "end": "22:30",
           "location": "CIF Gym 2",
           "status": "scheduled",
