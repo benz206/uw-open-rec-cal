@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:29:18.203Z",
+  "generatedAt": "2026-12-04T07:58:05.010Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -3175,20 +3175,20 @@
           "semester": "Fall 2026"
         },
         {
+          "id": "open-rec-badminton-2026-12-03-0830-pac-small-gym",
+          "date": "2026-12-03",
+          "start": "08:30",
+          "end": "12:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
           "id": "open-rec-badminton-2026-12-03-0930-cif-gym-3",
           "date": "2026-12-03",
           "start": "09:30",
           "end": "17:30",
           "location": "CIF Gym 3",
-          "status": "scheduled",
-          "semester": "Fall 2026"
-        },
-        {
-          "id": "open-rec-badminton-2026-12-03-1130-pac-small-gym",
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "12:30",
-          "location": "PAC Small Gym",
           "status": "scheduled",
           "semester": "Fall 2026"
         },
@@ -3209,6 +3209,15 @@
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-04-0930-cif-gym-3",
+          "date": "2026-12-04",
+          "start": "09:30",
+          "end": "12:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
         },
         {
           "id": "open-rec-badminton-2026-12-04-1500-cif-gym-3",
@@ -5266,9 +5275,9 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-basketball-2026-12-06-1730-cif-gym-1",
+          "id": "open-rec-basketball-2026-12-06-1400-cif-gym-1",
           "date": "2026-12-06",
-          "start": "17:30",
+          "start": "14:00",
           "end": "00:30",
           "location": "CIF Gym 1",
           "status": "scheduled",
@@ -15427,9 +15436,9 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-volleyball-2026-12-06-1700-cif-gym-2",
+          "id": "open-rec-volleyball-2026-12-06-1500-cif-gym-2",
           "date": "2026-12-06",
-          "start": "17:00",
+          "start": "15:00",
           "end": "00:00",
           "location": "CIF Gym 2",
           "status": "scheduled",
@@ -16984,6 +16993,33 @@
           "id": "open-rec-warrior-zone-2026-12-06-0900",
           "date": "2026-12-06",
           "start": "09:00",
+          "end": "00:30",
+          "location": "Warrior Zone",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-warrior-zone-2026-12-07-0600",
+          "date": "2026-12-07",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "Warrior Zone",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-warrior-zone-2026-12-08-0600",
+          "date": "2026-12-08",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "Warrior Zone",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-warrior-zone-2026-12-09-0600",
+          "date": "2026-12-09",
+          "start": "06:00",
           "end": "00:30",
           "location": "Warrior Zone",
           "status": "scheduled",
