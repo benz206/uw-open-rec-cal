@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:53:48.317Z",
+  "generatedAt": "2026-12-05T07:51:45.518Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -14680,7 +14680,7 @@
           "id": "open-rec-studio-2026-12-05-0900",
           "date": "2026-12-05",
           "start": "09:00",
-          "end": "17:00",
+          "end": "16:00",
           "location": "PAC Studio 2",
           "status": "scheduled",
           "semester": "Fall 2026"
