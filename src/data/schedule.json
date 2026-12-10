@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:08:03.519Z",
+  "generatedAt": "2026-12-10T22:51:37.564Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -5611,7 +5611,7 @@
           "id": "open-rec-basketball-2027-01-15-0600-cif-gym-3",
           "date": "2027-01-15",
           "start": "06:00",
-          "end": "19:30",
+          "end": "00:00",
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -17672,7 +17672,7 @@
         {
           "id": "f966b35d-96ad-4897-97c4-dd6eac9f1f1e",
           "name": "Winter 2027",
-          "hasOfferings": false
+          "hasOfferings": true
         }
       ],
       "sessions": [
@@ -18656,6 +18656,1023 @@
           "location": "PAC Fitness Centre",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-04-0600",
+          "date": "2027-01-04",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-05-0600",
+          "date": "2027-01-05",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-06-0600",
+          "date": "2027-01-06",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-07-0600",
+          "date": "2027-01-07",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-08-0600",
+          "date": "2027-01-08",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-09-0900",
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-10-0900",
+          "date": "2027-01-10",
+          "start": "09:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-11-0600",
+          "date": "2027-01-11",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-12-0600",
+          "date": "2027-01-12",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-13-0600",
+          "date": "2027-01-13",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-14-0600",
+          "date": "2027-01-14",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-15-0600",
+          "date": "2027-01-15",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-16-0700",
+          "date": "2027-01-16",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-17-0700",
+          "date": "2027-01-17",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-18-0600",
+          "date": "2027-01-18",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-19-0600",
+          "date": "2027-01-19",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-20-0600",
+          "date": "2027-01-20",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-21-0600",
+          "date": "2027-01-21",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-22-0600",
+          "date": "2027-01-22",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-23-0700",
+          "date": "2027-01-23",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-24-0700",
+          "date": "2027-01-24",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-25-0600",
+          "date": "2027-01-25",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-26-0600",
+          "date": "2027-01-26",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-27-0600",
+          "date": "2027-01-27",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-28-0600",
+          "date": "2027-01-28",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-29-0600",
+          "date": "2027-01-29",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-30-0700",
+          "date": "2027-01-30",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-01-31-0700",
+          "date": "2027-01-31",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-01-0600",
+          "date": "2027-02-01",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-02-0600",
+          "date": "2027-02-02",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-03-0600",
+          "date": "2027-02-03",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-04-0600",
+          "date": "2027-02-04",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-05-0600",
+          "date": "2027-02-05",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-06-0700",
+          "date": "2027-02-06",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-07-0700",
+          "date": "2027-02-07",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-08-0600",
+          "date": "2027-02-08",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-09-0600",
+          "date": "2027-02-09",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-10-0600",
+          "date": "2027-02-10",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-11-0600",
+          "date": "2027-02-11",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-12-0600",
+          "date": "2027-02-12",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-13-0700",
+          "date": "2027-02-13",
+          "start": "07:00",
+          "end": "17:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-15-0900",
+          "date": "2027-02-15",
+          "start": "09:00",
+          "end": "12:00",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-16-0600",
+          "date": "2027-02-16",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-17-0600",
+          "date": "2027-02-17",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-18-0600",
+          "date": "2027-02-18",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-19-0600",
+          "date": "2027-02-19",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-20-0700",
+          "date": "2027-02-20",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-21-0700",
+          "date": "2027-02-21",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-22-0600",
+          "date": "2027-02-22",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-23-0600",
+          "date": "2027-02-23",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-24-0600",
+          "date": "2027-02-24",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-25-0600",
+          "date": "2027-02-25",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-26-0600",
+          "date": "2027-02-26",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-27-0700",
+          "date": "2027-02-27",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-02-28-0700",
+          "date": "2027-02-28",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-01-0600",
+          "date": "2027-03-01",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-02-0600",
+          "date": "2027-03-02",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-03-0600",
+          "date": "2027-03-03",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-04-0600",
+          "date": "2027-03-04",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-05-0600",
+          "date": "2027-03-05",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-06-0700",
+          "date": "2027-03-06",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-07-0700",
+          "date": "2027-03-07",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-08-0600",
+          "date": "2027-03-08",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-09-0600",
+          "date": "2027-03-09",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-10-0600",
+          "date": "2027-03-10",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-11-0600",
+          "date": "2027-03-11",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-12-0600",
+          "date": "2027-03-12",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-13-0700",
+          "date": "2027-03-13",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-14-0700",
+          "date": "2027-03-14",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-15-0600",
+          "date": "2027-03-15",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-16-0600",
+          "date": "2027-03-16",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-17-0600",
+          "date": "2027-03-17",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-18-0600",
+          "date": "2027-03-18",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-19-0600",
+          "date": "2027-03-19",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-20-0700",
+          "date": "2027-03-20",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-21-0700",
+          "date": "2027-03-21",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-22-0600",
+          "date": "2027-03-22",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-23-0600",
+          "date": "2027-03-23",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-24-0600",
+          "date": "2027-03-24",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-25-0600",
+          "date": "2027-03-25",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-27-0700",
+          "date": "2027-03-27",
+          "start": "07:00",
+          "end": "17:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-29-0600",
+          "date": "2027-03-29",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-30-0600",
+          "date": "2027-03-30",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-03-31-0600",
+          "date": "2027-03-31",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-01-0600",
+          "date": "2027-04-01",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-02-0600",
+          "date": "2027-04-02",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-03-0700",
+          "date": "2027-04-03",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-04-0700",
+          "date": "2027-04-04",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-05-0600",
+          "date": "2027-04-05",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-06-0600",
+          "date": "2027-04-06",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-08-0600",
+          "date": "2027-04-08",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-09-0600",
+          "date": "2027-04-09",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-10-0700",
+          "date": "2027-04-10",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-11-0700",
+          "date": "2027-04-11",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-12-0600",
+          "date": "2027-04-12",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-13-0600",
+          "date": "2027-04-13",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-14-0600",
+          "date": "2027-04-14",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-15-0600",
+          "date": "2027-04-15",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-16-0600",
+          "date": "2027-04-16",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-17-0700",
+          "date": "2027-04-17",
+          "start": "07:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-18-0700",
+          "date": "2027-04-18",
+          "start": "07:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-19-0600",
+          "date": "2027-04-19",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-20-0600",
+          "date": "2027-04-20",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-21-0600",
+          "date": "2027-04-21",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-22-0600",
+          "date": "2027-04-22",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-23-0600",
+          "date": "2027-04-23",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-24-0700",
+          "date": "2027-04-24",
+          "start": "07:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-25-0700",
+          "date": "2027-04-25",
+          "start": "07:00",
+          "end": "22:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-26-0600",
+          "date": "2027-04-26",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-27-0600",
+          "date": "2027-04-27",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-28-0600",
+          "date": "2027-04-28",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-29-0600",
+          "date": "2027-04-29",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-30-0600",
+          "date": "2027-04-30",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
         }
       ]
     },
