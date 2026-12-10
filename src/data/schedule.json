@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:33:26.403Z",
+  "generatedAt": "2026-12-10T03:08:03.519Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -9382,9 +9382,18 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-20-0700-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-20-0700-field-house-field-b",
           "date": "2027-02-20",
           "start": "07:00",
+          "end": "13:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-02-20-1300-field-house-field-a",
+          "date": "2027-02-20",
+          "start": "13:00",
           "end": "14:30",
           "location": "Field House Field A",
           "status": "scheduled",
