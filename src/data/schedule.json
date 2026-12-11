@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:51:37.564Z",
+  "generatedAt": "2026-12-11T15:12:13.764Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -17,7 +17,7 @@
         {
           "id": "f966b35d-96ad-4897-97c4-dd6eac9f1f1e",
           "name": "Winter 2027",
-          "hasOfferings": false
+          "hasOfferings": true
         }
       ],
       "sessions": [
@@ -983,6 +983,294 @@
           "location": "CIF Fitness Centre",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-04-1500",
+          "date": "2027-01-04",
+          "start": "15:00",
+          "end": "22:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-05-1500",
+          "date": "2027-01-05",
+          "start": "15:00",
+          "end": "22:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-06-1500",
+          "date": "2027-01-06",
+          "start": "15:00",
+          "end": "22:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-07-1500",
+          "date": "2027-01-07",
+          "start": "15:00",
+          "end": "22:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-08-1500",
+          "date": "2027-01-08",
+          "start": "15:00",
+          "end": "22:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-09-1500",
+          "date": "2027-01-09",
+          "start": "15:00",
+          "end": "22:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-10-1500",
+          "date": "2027-01-10",
+          "start": "15:00",
+          "end": "22:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-11-1500",
+          "date": "2027-01-11",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-12-1500",
+          "date": "2027-01-12",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-13-1500",
+          "date": "2027-01-13",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-14-1500",
+          "date": "2027-01-14",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-15-1500",
+          "date": "2027-01-15",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-18-1500",
+          "date": "2027-01-18",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-19-1500",
+          "date": "2027-01-19",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-20-1500",
+          "date": "2027-01-20",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-21-1500",
+          "date": "2027-01-21",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-22-1500",
+          "date": "2027-01-22",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-25-1500",
+          "date": "2027-01-25",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-26-1500",
+          "date": "2027-01-26",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-27-1500",
+          "date": "2027-01-27",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-28-1500",
+          "date": "2027-01-28",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-01-29-1500",
+          "date": "2027-01-29",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-01-1500",
+          "date": "2027-02-01",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-02-1500",
+          "date": "2027-02-02",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-03-1500",
+          "date": "2027-02-03",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-04-1500",
+          "date": "2027-02-04",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-05-1500",
+          "date": "2027-02-05",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-08-1500",
+          "date": "2027-02-08",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-09-1500",
+          "date": "2027-02-09",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-10-1500",
+          "date": "2027-02-10",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-11-1500",
+          "date": "2027-02-11",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "cif-fitness-centre-hours-2027-02-12-1500",
+          "date": "2027-02-12",
+          "start": "15:00",
+          "end": "00:30",
+          "location": "CIF Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
         }
       ]
     },
@@ -3427,11 +3715,38 @@
           "semester": "Fall 2026"
         },
         {
+          "id": "open-rec-badminton-2026-12-20-0900-cif-gym-3",
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": "22:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-badminton-2026-12-22-0830-cif-gym-3",
+          "date": "2026-12-22",
+          "start": "08:30",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
           "id": "open-rec-badminton-2027-01-07-0600-cif-gym-2",
           "date": "2027-01-07",
           "start": "06:00",
-          "end": "22:30",
+          "end": "17:30",
           "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-07-2000-pac-small-gym",
+          "date": "2027-01-07",
+          "start": "20:00",
+          "end": "22:30",
+          "location": "PAC Small Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -5527,6 +5842,42 @@
           "semester": "Fall 2026"
         },
         {
+          "id": "open-rec-basketball-2026-12-20-1230-cif-gym-1",
+          "date": "2026-12-20",
+          "start": "12:30",
+          "end": "22:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-21-1230-cif-gym-1",
+          "date": "2026-12-21",
+          "start": "12:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-22-1230-cif-gym-1",
+          "date": "2026-12-22",
+          "start": "12:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-23-1230-cif-gym-1",
+          "date": "2026-12-23",
+          "start": "12:30",
+          "end": "16:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
           "id": "open-rec-basketball-2027-01-04-1730-cif-gym-3",
           "date": "2027-01-04",
           "start": "17:30",
@@ -5541,6 +5892,24 @@
           "start": "06:00",
           "end": "22:30",
           "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-07-1800-cif-gym-3",
+          "date": "2027-01-07",
+          "start": "18:00",
+          "end": "19:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-07-2000-pac-main-gym",
+          "date": "2027-01-07",
+          "start": "20:00",
+          "end": "22:30",
+          "location": "PAC Main Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -10922,6 +11291,42 @@
           "location": "CIF Gym 1",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-futsol-2026-12-20-0900",
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": "12:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-futsol-2026-12-21-0600",
+          "date": "2026-12-21",
+          "start": "06:00",
+          "end": "12:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-futsol-2026-12-22-0600",
+          "date": "2026-12-22",
+          "start": "06:00",
+          "end": "12:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-futsol-2026-12-23-0800",
+          "date": "2026-12-23",
+          "start": "08:00",
+          "end": "12:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
         }
       ]
     },
@@ -11516,6 +11921,33 @@
           "date": "2026-12-16",
           "start": "19:00",
           "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-pickleball-2026-12-21-0900-cif-gym-3",
+          "date": "2026-12-21",
+          "start": "09:00",
+          "end": "17:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-pickleball-2026-12-21-1900-cif-gym-3",
+          "date": "2026-12-21",
+          "start": "19:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-pickleball-2026-12-23-0800-cif-gym-3",
+          "date": "2026-12-23",
+          "start": "08:00",
+          "end": "16:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Fall 2026"
@@ -14945,6 +15377,60 @@
           "location": "PAC Studio 2",
           "status": "scheduled",
           "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-studio-2026-12-20-0900",
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": "11:30",
+          "location": "PAC Studio 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-studio-2026-12-20-1700",
+          "date": "2026-12-20",
+          "start": "17:00",
+          "end": "22:30",
+          "location": "PAC Studio 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-studio-2026-12-21-0600",
+          "date": "2026-12-21",
+          "start": "06:00",
+          "end": "19:00",
+          "location": "PAC Studio 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-studio-2026-12-21-2230",
+          "date": "2026-12-21",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "PAC Studio 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-studio-2026-12-22-0600",
+          "date": "2026-12-22",
+          "start": "06:00",
+          "end": "20:00",
+          "location": "PAC Studio 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-studio-2026-12-23-0800",
+          "date": "2026-12-23",
+          "start": "08:00",
+          "end": "16:30",
+          "location": "PAC Studio 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
         }
       ]
     },
@@ -16196,6 +16682,51 @@
           "date": "2026-12-19",
           "start": "09:00",
           "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-20-0900-cif-gym-2",
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-21-0600-cif-gym-2",
+          "date": "2026-12-21",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-22-0600-cif-gym-2",
+          "date": "2026-12-22",
+          "start": "06:00",
+          "end": "20:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-22-2200-cif-gym-2",
+          "date": "2026-12-22",
+          "start": "22:00",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-volleyball-2026-12-23-0800-cif-gym-2",
+          "date": "2026-12-23",
+          "start": "08:00",
+          "end": "16:30",
           "location": "CIF Gym 2",
           "status": "scheduled",
           "semester": "Fall 2026"
