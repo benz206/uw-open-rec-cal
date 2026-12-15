@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:39:21.311Z",
+  "generatedAt": "2026-12-15T13:59:22.632Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -6679,9 +6679,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-basketball-2027-01-11-0600-cif-gym-3",
+          "id": "open-rec-basketball-2027-01-11-1200-cif-gym-3",
           "date": "2027-01-11",
-          "start": "06:00",
+          "start": "12:00",
           "end": "00:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
