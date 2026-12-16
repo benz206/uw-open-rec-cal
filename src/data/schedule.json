@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:37:40.273Z",
+  "generatedAt": "2026-12-16T21:07:17.136Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -6526,9 +6526,9 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-basketball-2026-12-16-1430-cif-gym-1",
+          "id": "open-rec-basketball-2026-12-16-1330-cif-gym-1",
           "date": "2026-12-16",
-          "start": "14:30",
+          "start": "13:30",
           "end": "00:30",
           "location": "CIF Gym 1",
           "status": "scheduled",
@@ -9970,7 +9970,7 @@
           "id": "open-rec-field-house-2027-01-23-1800-field-house-field-a",
           "date": "2027-01-23",
           "start": "18:00",
-          "end": "00:30",
+          "end": "00:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -11578,6 +11578,15 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-04-11-2100-field-house-field-a",
+          "date": "2027-04-11",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-04-12-0600-field-house-field-c",
           "date": "2027-04-12",
           "start": "06:00",
@@ -12052,7 +12061,7 @@
           "id": "open-rec-futsol-2026-12-16-0600",
           "date": "2026-12-16",
           "start": "06:00",
-          "end": "11:30",
+          "end": "13:00",
           "location": "CIF Gym 1",
           "status": "scheduled",
           "semester": "Fall 2026"
@@ -12700,9 +12709,9 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-pickleball-2026-12-16-1300-cif-gym-3",
+          "id": "open-rec-pickleball-2026-12-16-1400-cif-gym-3",
           "date": "2026-12-16",
-          "start": "13:00",
+          "start": "14:00",
           "end": "17:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
@@ -13900,30 +13909,30 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-03-29-1300",
+          "id": "open-rec-skate-2027-03-29-1330",
           "date": "2027-03-29",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-03-30-1300",
+          "id": "open-rec-skate-2027-03-30-1330",
           "date": "2027-03-30",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-01-1300",
+          "id": "open-rec-skate-2027-04-01-1330",
           "date": "2027-04-01",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
@@ -13936,30 +13945,30 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-05-1300",
+          "id": "open-rec-skate-2027-04-05-1330",
           "date": "2027-04-05",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-06-1300",
+          "id": "open-rec-skate-2027-04-06-1330",
           "date": "2027-04-06",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-08-1300",
+          "id": "open-rec-skate-2027-04-08-1330",
           "date": "2027-04-08",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
@@ -13972,30 +13981,30 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-12-1300",
+          "id": "open-rec-skate-2027-04-12-1330",
           "date": "2027-04-12",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-13-1300",
+          "id": "open-rec-skate-2027-04-13-1330",
           "date": "2027-04-13",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-15-1300",
+          "id": "open-rec-skate-2027-04-15-1330",
           "date": "2027-04-15",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
@@ -14008,30 +14017,30 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-19-1300",
+          "id": "open-rec-skate-2027-04-19-1330",
           "date": "2027-04-19",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-20-1300",
+          "id": "open-rec-skate-2027-04-20-1330",
           "date": "2027-04-20",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-22-1300",
+          "id": "open-rec-skate-2027-04-22-1330",
           "date": "2027-04-22",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
@@ -14044,21 +14053,21 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-26-1300",
+          "id": "open-rec-skate-2027-04-26-1330",
           "date": "2027-04-26",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-skate-2027-04-27-1300",
+          "id": "open-rec-skate-2027-04-27-1330",
           "date": "2027-04-27",
-          "start": "13:00",
-          "end": "14:00",
+          "start": "13:30",
+          "end": "14:30",
           "location": "CIF Arena",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         }
       ]
@@ -21659,6 +21668,15 @@
           "date": "2027-04-06",
           "start": "06:00",
           "end": "00:30",
+          "location": "PAC Fitness Centre",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "pac-fitness-centre-hours-2027-04-07-0600",
+          "date": "2027-04-07",
+          "start": "06:00",
+          "end": "16:30",
           "location": "PAC Fitness Centre",
           "status": "scheduled",
           "semester": "Winter 2027"
