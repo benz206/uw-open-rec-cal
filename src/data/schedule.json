@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:07:17.136Z",
+  "generatedAt": "2026-12-17T22:08:56.814Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -1849,48 +1849,48 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-12-1500",
+          "id": "cif-fitness-centre-hours-2027-04-12-0800",
           "date": "2027-04-12",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-13-1500",
+          "id": "cif-fitness-centre-hours-2027-04-13-0800",
           "date": "2027-04-13",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-14-1500",
+          "id": "cif-fitness-centre-hours-2027-04-14-0800",
           "date": "2027-04-14",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-15-1500",
+          "id": "cif-fitness-centre-hours-2027-04-15-0800",
           "date": "2027-04-15",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-16-1500",
+          "id": "cif-fitness-centre-hours-2027-04-16-0800",
           "date": "2027-04-16",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
@@ -1912,48 +1912,48 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-19-1500",
+          "id": "cif-fitness-centre-hours-2027-04-19-0800",
           "date": "2027-04-19",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-20-1500",
+          "id": "cif-fitness-centre-hours-2027-04-20-0800",
           "date": "2027-04-20",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-21-1500",
+          "id": "cif-fitness-centre-hours-2027-04-21-0800",
           "date": "2027-04-21",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-22-1500",
+          "id": "cif-fitness-centre-hours-2027-04-22-0800",
           "date": "2027-04-22",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-23-1500",
+          "id": "cif-fitness-centre-hours-2027-04-23-0800",
           "date": "2027-04-23",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
@@ -1975,48 +1975,48 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-26-1500",
+          "id": "cif-fitness-centre-hours-2027-04-26-0800",
           "date": "2027-04-26",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-27-1500",
+          "id": "cif-fitness-centre-hours-2027-04-27-0800",
           "date": "2027-04-27",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-28-1500",
+          "id": "cif-fitness-centre-hours-2027-04-28-0800",
           "date": "2027-04-28",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-29-1500",
+          "id": "cif-fitness-centre-hours-2027-04-29-0800",
           "date": "2027-04-29",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-04-30-1500",
+          "id": "cif-fitness-centre-hours-2027-04-30-0800",
           "date": "2027-04-30",
-          "start": "15:00",
+          "start": "08:00",
           "end": "00:30",
           "location": "CIF Fitness Centre",
-          "status": "scheduled",
+          "status": "changed",
           "semester": "Winter 2027"
         }
       ]
@@ -9763,6 +9763,15 @@
           "id": "open-rec-field-house-2027-01-13-0600-field-house-field-a",
           "date": "2027-01-13",
           "start": "06:00",
+          "end": "16:00",
+          "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-13-1730-field-house-field-a",
+          "date": "2027-01-13",
+          "start": "17:30",
           "end": "00:30",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -9868,9 +9877,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-01-19-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-01-19-0800-field-house-field-a",
           "date": "2027-01-19",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -9898,7 +9907,7 @@
           "id": "open-rec-field-house-2027-01-20-0600-field-house-field-a",
           "date": "2027-01-20",
           "start": "06:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -9913,9 +9922,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-01-21-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-01-21-0600-field-house-field-a",
           "date": "2027-01-21",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10021,9 +10030,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-01-26-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-01-26-0800-field-house-field-a",
           "date": "2027-01-26",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10060,15 +10069,15 @@
           "id": "open-rec-field-house-2027-01-27-0900-field-house-field-a",
           "date": "2027-01-27",
           "start": "09:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-01-28-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-01-28-0600-field-house-field-a",
           "date": "2027-01-28",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10165,9 +10174,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-02-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-02-0800-field-house-field-a",
           "date": "2027-02-02",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10204,15 +10213,15 @@
           "id": "open-rec-field-house-2027-02-03-0900-field-house-field-a",
           "date": "2027-02-03",
           "start": "09:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-04-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-04-0600-field-house-field-a",
           "date": "2027-02-04",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10327,9 +10336,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-09-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-09-0800-field-house-field-a",
           "date": "2027-02-09",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10366,15 +10375,15 @@
           "id": "open-rec-field-house-2027-02-10-0900-field-house-field-a",
           "date": "2027-02-10",
           "start": "09:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-11-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-11-0600-field-house-field-a",
           "date": "2027-02-11",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10444,9 +10453,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-16-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-16-0800-field-house-field-a",
           "date": "2027-02-16",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10489,9 +10498,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-18-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-18-0600-field-house-field-a",
           "date": "2027-02-18",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10597,9 +10606,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-23-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-23-0800-field-house-field-a",
           "date": "2027-02-23",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10636,15 +10645,15 @@
           "id": "open-rec-field-house-2027-02-24-0900-field-house-field-a",
           "date": "2027-02-24",
           "start": "09:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-25-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-25-0600-field-house-field-a",
           "date": "2027-02-25",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10723,9 +10732,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-02-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-02-0800-field-house-field-a",
           "date": "2027-03-02",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10762,15 +10771,15 @@
           "id": "open-rec-field-house-2027-03-03-0900-field-house-field-a",
           "date": "2027-03-03",
           "start": "09:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-04-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-04-0600-field-house-field-a",
           "date": "2027-03-04",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10867,9 +10876,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-09-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-09-0800-field-house-field-a",
           "date": "2027-03-09",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -10906,15 +10915,15 @@
           "id": "open-rec-field-house-2027-03-10-0900-field-house-field-a",
           "date": "2027-03-10",
           "start": "09:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-11-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-11-0600-field-house-field-a",
           "date": "2027-03-11",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -11020,9 +11029,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-16-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-16-0800-field-house-field-a",
           "date": "2027-03-16",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -11059,15 +11068,15 @@
           "id": "open-rec-field-house-2027-03-17-0900-field-house-field-a",
           "date": "2027-03-17",
           "start": "09:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-18-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-18-0600-field-house-field-a",
           "date": "2027-03-18",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -11173,9 +11182,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-23-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-23-0800-field-house-field-a",
           "date": "2027-03-23",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -11218,18 +11227,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-24-1600-field-house-field-a",
-          "date": "2027-03-24",
-          "start": "16:00",
-          "end": "17:30",
-          "location": "Field House Field A",
-          "status": "scheduled",
-          "semester": "Winter 2027"
-        },
-        {
-          "id": "open-rec-field-house-2027-03-25-0800-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-25-0600-field-house-field-a",
           "date": "2027-03-25",
-          "start": "08:00",
+          "start": "06:00",
           "end": "09:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -11290,9 +11290,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-30-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-30-0800-field-house-field-a",
           "date": "2027-03-30",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -11320,7 +11320,7 @@
           "id": "open-rec-field-house-2027-03-31-0900-field-house-field-a",
           "date": "2027-03-31",
           "start": "09:00",
-          "end": "17:30",
+          "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -11659,9 +11659,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-04-15-1900-field-house-field-b",
+          "id": "open-rec-field-house-2027-04-15-2000-field-house-field-b",
           "date": "2027-04-15",
-          "start": "19:00",
+          "start": "20:00",
           "end": "00:30",
           "location": "Field House Field B",
           "status": "scheduled",
@@ -19027,6 +19027,15 @@
           "id": "open-rec-warrior-zone-2027-01-08-0600",
           "date": "2027-01-08",
           "start": "06:00",
+          "end": "22:30",
+          "location": "Warrior Zone",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-warrior-zone-2027-01-09-0900",
+          "date": "2027-01-09",
+          "start": "09:00",
           "end": "22:30",
           "location": "Warrior Zone",
           "status": "scheduled",
