@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:08:56.814Z",
+  "generatedAt": "2026-12-18T22:02:25.990Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -1714,9 +1714,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "cif-fitness-centre-hours-2027-03-27-0700",
+          "id": "cif-fitness-centre-hours-2027-03-27-0900",
           "date": "2027-03-27",
-          "start": "07:00",
+          "start": "09:00",
           "end": "17:30",
           "location": "CIF Fitness Centre",
           "status": "scheduled",
@@ -4480,11 +4480,101 @@
           "semester": "Fall 2026"
         },
         {
+          "id": "open-rec-badminton-2027-01-04-0830-pac-small-gym",
+          "date": "2027-01-04",
+          "start": "08:30",
+          "end": "11:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-04-1430-pac-small-gym",
+          "date": "2027-01-04",
+          "start": "14:30",
+          "end": "22:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-05-0600-cif-gym-2",
+          "date": "2027-01-05",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-05-0830-pac-small-gym",
+          "date": "2027-01-05",
+          "start": "08:30",
+          "end": "10:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-05-1330-pac-small-gym",
+          "date": "2027-01-05",
+          "start": "13:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-05-2000-pac-small-gym",
+          "date": "2027-01-05",
+          "start": "20:00",
+          "end": "22:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-06-0830-pac-small-gym",
+          "date": "2027-01-06",
+          "start": "08:30",
+          "end": "09:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-06-1330-pac-small-gym",
+          "date": "2027-01-06",
+          "start": "13:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-06-2000-pac-small-gym",
+          "date": "2027-01-06",
+          "start": "20:00",
+          "end": "22:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-badminton-2027-01-07-0600-cif-gym-2",
           "date": "2027-01-07",
           "start": "06:00",
           "end": "17:30",
           "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-07-0830-pac-small-gym",
+          "date": "2027-01-07",
+          "start": "08:30",
+          "end": "12:30",
+          "location": "PAC Small Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -4520,6 +4610,474 @@
           "date": "2027-01-10",
           "start": "09:00",
           "end": "22:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-11-0830-pac-small-gym",
+          "date": "2027-01-11",
+          "start": "08:30",
+          "end": "11:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-11-1430-pac-small-gym",
+          "date": "2027-01-11",
+          "start": "14:30",
+          "end": "20:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-12-0600-cif-gym-2",
+          "date": "2027-01-12",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-12-0830-pac-small-gym",
+          "date": "2027-01-12",
+          "start": "08:30",
+          "end": "10:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-12-1330-pac-small-gym",
+          "date": "2027-01-12",
+          "start": "13:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-13-0830-pac-small-gym",
+          "date": "2027-01-13",
+          "start": "08:30",
+          "end": "11:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-13-1330-pac-small-gym",
+          "date": "2027-01-13",
+          "start": "13:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-14-0600-cif-gym-2",
+          "date": "2027-01-14",
+          "start": "06:00",
+          "end": "11:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-14-0830-pac-small-gym",
+          "date": "2027-01-14",
+          "start": "08:30",
+          "end": "19:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-14-2000-cif-gym-2",
+          "date": "2027-01-14",
+          "start": "20:00",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-15-0600-pac-small-gym",
+          "date": "2027-01-15",
+          "start": "06:00",
+          "end": "08:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-15-0900-cif-gym-2",
+          "date": "2027-01-15",
+          "start": "09:00",
+          "end": "12:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-15-1400-pac-small-gym",
+          "date": "2027-01-15",
+          "start": "14:00",
+          "end": "18:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-15-2000-pac-small-gym",
+          "date": "2027-01-15",
+          "start": "20:00",
+          "end": "00:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-15-2130-cif-gym-2",
+          "date": "2027-01-15",
+          "start": "21:30",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-16-0700-pac-small-gym",
+          "date": "2027-01-16",
+          "start": "07:00",
+          "end": "08:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-16-1230-pac-small-gym",
+          "date": "2027-01-16",
+          "start": "12:30",
+          "end": "00:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-16-1900-cif-gym-2",
+          "date": "2027-01-16",
+          "start": "19:00",
+          "end": "00:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-17-0700-pac-small-gym",
+          "date": "2027-01-17",
+          "start": "07:00",
+          "end": "11:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-17-1430-pac-small-gym",
+          "date": "2027-01-17",
+          "start": "14:30",
+          "end": "00:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-17-1900-cif-gym-2",
+          "date": "2027-01-17",
+          "start": "19:00",
+          "end": "20:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-18-0830-pac-small-gym",
+          "date": "2027-01-18",
+          "start": "08:30",
+          "end": "11:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-18-1430-pac-small-gym",
+          "date": "2027-01-18",
+          "start": "14:30",
+          "end": "20:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-19-0600-cif-gym-2",
+          "date": "2027-01-19",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-19-0830-pac-small-gym",
+          "date": "2027-01-19",
+          "start": "08:30",
+          "end": "10:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-19-1330-pac-small-gym",
+          "date": "2027-01-19",
+          "start": "13:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-20-0830-pac-small-gym",
+          "date": "2027-01-20",
+          "start": "08:30",
+          "end": "11:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-20-1330-pac-small-gym",
+          "date": "2027-01-20",
+          "start": "13:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-21-0600-cif-gym-2",
+          "date": "2027-01-21",
+          "start": "06:00",
+          "end": "17:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-21-0830-pac-small-gym",
+          "date": "2027-01-21",
+          "start": "08:30",
+          "end": "12:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-21-2000-cif-gym-2",
+          "date": "2027-01-21",
+          "start": "20:00",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-22-0600-pac-small-gym",
+          "date": "2027-01-22",
+          "start": "06:00",
+          "end": "08:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-22-0900-cif-gym-2",
+          "date": "2027-01-22",
+          "start": "09:00",
+          "end": "12:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-22-1100-pac-small-gym",
+          "date": "2027-01-22",
+          "start": "11:00",
+          "end": "18:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-22-2300-pac-small-gym",
+          "date": "2027-01-22",
+          "start": "23:00",
+          "end": "00:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-23-0700-cif-gym-2",
+          "date": "2027-01-23",
+          "start": "07:00",
+          "end": "21:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-23-0700-pac-small-gym",
+          "date": "2027-01-23",
+          "start": "07:00",
+          "end": "08:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-23-1630-pac-small-gym",
+          "date": "2027-01-23",
+          "start": "16:30",
+          "end": "00:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-24-0700-pac-small-gym",
+          "date": "2027-01-24",
+          "start": "07:00",
+          "end": "11:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-24-1430-pac-small-gym",
+          "date": "2027-01-24",
+          "start": "14:30",
+          "end": "00:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-25-0830-pac-small-gym",
+          "date": "2027-01-25",
+          "start": "08:30",
+          "end": "11:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-25-1430-pac-small-gym",
+          "date": "2027-01-25",
+          "start": "14:30",
+          "end": "20:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-26-0830-pac-small-gym",
+          "date": "2027-01-26",
+          "start": "08:30",
+          "end": "10:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-26-1330-pac-small-gym",
+          "date": "2027-01-26",
+          "start": "13:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-27-0830-pac-small-gym",
+          "date": "2027-01-27",
+          "start": "08:30",
+          "end": "11:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-27-1330-pac-small-gym",
+          "date": "2027-01-27",
+          "start": "13:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-28-0830-pac-small-gym",
+          "date": "2027-01-28",
+          "start": "08:30",
+          "end": "12:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-28-1430-pac-small-gym",
+          "date": "2027-01-28",
+          "start": "14:30",
+          "end": "17:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-29-0600-pac-small-gym",
+          "date": "2027-01-29",
+          "start": "06:00",
+          "end": "08:30",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-29-1330-pac-small-gym",
+          "date": "2027-01-29",
+          "start": "13:30",
+          "end": "18:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-29-2030-pac-small-gym",
+          "date": "2027-01-29",
+          "start": "20:30",
+          "end": "00:00",
+          "location": "PAC Small Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-badminton-2027-01-30-1330-pac-small-gym",
+          "date": "2027-01-30",
+          "start": "13:30",
+          "end": "00:00",
           "location": "PAC Small Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -6625,11 +7183,29 @@
           "semester": "Fall 2026"
         },
         {
-          "id": "open-rec-basketball-2027-01-04-1730-cif-gym-3",
+          "id": "open-rec-basketball-2027-01-04-0600-cif-gym-3",
           "date": "2027-01-04",
-          "start": "17:30",
+          "start": "06:00",
           "end": "22:30",
           "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-04-0830-pac-main-gym",
+          "date": "2027-01-04",
+          "start": "08:30",
+          "end": "16:00",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-04-1930-pac-main-gym",
+          "date": "2027-01-04",
+          "start": "19:30",
+          "end": "22:30",
+          "location": "PAC Main Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -6643,11 +7219,83 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-basketball-2027-01-05-0900-pac-main-gym",
+          "date": "2027-01-05",
+          "start": "09:00",
+          "end": "15:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-basketball-2027-01-05-1930-cif-gym-3",
           "date": "2027-01-05",
           "start": "19:30",
           "end": "22:30",
           "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-05-2000-pac-main-gym",
+          "date": "2027-01-05",
+          "start": "20:00",
+          "end": "22:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-06-0600-cif-gym-3",
+          "date": "2027-01-06",
+          "start": "06:00",
+          "end": "17:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-06-1100-pac-main-gym",
+          "date": "2027-01-06",
+          "start": "11:00",
+          "end": "15:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-06-1830-cif-gym-3",
+          "date": "2027-01-06",
+          "start": "18:30",
+          "end": "22:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-06-2030-pac-main-gym",
+          "date": "2027-01-06",
+          "start": "20:30",
+          "end": "22:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-07-0600-cif-gym-3",
+          "date": "2027-01-07",
+          "start": "06:00",
+          "end": "17:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-07-0900-pac-main-gym",
+          "date": "2027-01-07",
+          "start": "09:00",
+          "end": "15:30",
+          "location": "PAC Main Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -6670,10 +7318,28 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-basketball-2027-01-08-0600-cif-gym-3",
+          "date": "2027-01-08",
+          "start": "06:00",
+          "end": "09:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-basketball-2027-01-08-1300-cif-gym-3",
           "date": "2027-01-08",
           "start": "13:00",
           "end": "17:00",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-08-2100-cif-gym-3",
+          "date": "2027-01-08",
+          "start": "21:00",
+          "end": "22:30",
           "location": "CIF Gym 3",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -6718,8 +7384,26 @@
           "id": "open-rec-basketball-2027-01-11-0600-cif-gym-3",
           "date": "2027-01-11",
           "start": "06:00",
-          "end": "17:30",
+          "end": "00:00",
           "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-11-0830-pac-main-gym",
+          "date": "2027-01-11",
+          "start": "08:30",
+          "end": "16:00",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-11-2130-pac-main-gym",
+          "date": "2027-01-11",
+          "start": "21:30",
+          "end": "00:30",
+          "location": "PAC Main Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -6733,11 +7417,38 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-basketball-2027-01-12-0900-pac-main-gym",
+          "date": "2027-01-12",
+          "start": "09:00",
+          "end": "15:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-12-2000-pac-main-gym",
+          "date": "2027-01-12",
+          "start": "20:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-basketball-2027-01-13-0600-cif-gym-3",
           "date": "2027-01-13",
           "start": "06:00",
           "end": "18:30",
           "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-13-0900-pac-main-gym",
+          "date": "2027-01-13",
+          "start": "09:00",
+          "end": "15:30",
+          "location": "PAC Main Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -6751,6 +7462,15 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-basketball-2027-01-13-2100-pac-main-gym",
+          "date": "2027-01-13",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-basketball-2027-01-14-0600-cif-gym-3",
           "date": "2027-01-14",
           "start": "06:00",
@@ -6760,11 +7480,272 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-basketball-2027-01-14-0600-pac-main-gym",
+          "date": "2027-01-14",
+          "start": "06:00",
+          "end": "11:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-14-1400-pac-main-gym",
+          "date": "2027-01-14",
+          "start": "14:00",
+          "end": "17:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-14-2000-pac-main-gym",
+          "date": "2027-01-14",
+          "start": "20:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-basketball-2027-01-15-0600-cif-gym-3",
           "date": "2027-01-15",
           "start": "06:00",
           "end": "00:00",
           "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-15-0600-pac-main-gym",
+          "date": "2027-01-15",
+          "start": "06:00",
+          "end": "08:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-15-1400-pac-main-gym",
+          "date": "2027-01-15",
+          "start": "14:00",
+          "end": "18:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-15-2130-pac-main-gym",
+          "date": "2027-01-15",
+          "start": "21:30",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-16-0700-pac-main-gym",
+          "date": "2027-01-16",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-16-1900-cif-gym-3",
+          "date": "2027-01-16",
+          "start": "19:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-17-0700-pac-main-gym",
+          "date": "2027-01-17",
+          "start": "07:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-17-2130-cif-gym-3",
+          "date": "2027-01-17",
+          "start": "21:30",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-18-0600-cif-gym-3",
+          "date": "2027-01-18",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-18-0830-pac-main-gym",
+          "date": "2027-01-18",
+          "start": "08:30",
+          "end": "16:00",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-18-2130-pac-main-gym",
+          "date": "2027-01-18",
+          "start": "21:30",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-19-0600-cif-gym-3",
+          "date": "2027-01-19",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-19-0900-pac-main-gym",
+          "date": "2027-01-19",
+          "start": "09:00",
+          "end": "15:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-20-0600-cif-gym-3",
+          "date": "2027-01-20",
+          "start": "06:00",
+          "end": "18:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-20-0900-pac-main-gym",
+          "date": "2027-01-20",
+          "start": "09:00",
+          "end": "15:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-20-2100-pac-main-gym",
+          "date": "2027-01-20",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-20-2300-cif-gym-3",
+          "date": "2027-01-20",
+          "start": "23:00",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-21-0600-cif-gym-3",
+          "date": "2027-01-21",
+          "start": "06:00",
+          "end": "17:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-21-0900-pac-main-gym",
+          "date": "2027-01-21",
+          "start": "09:00",
+          "end": "15:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-21-1930-cif-gym-3",
+          "date": "2027-01-21",
+          "start": "19:30",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-21-2000-pac-main-gym",
+          "date": "2027-01-21",
+          "start": "20:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-22-0600-cif-gym-3",
+          "date": "2027-01-22",
+          "start": "06:00",
+          "end": "15:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-22-0600-pac-main-gym",
+          "date": "2027-01-22",
+          "start": "06:00",
+          "end": "10:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-22-1300-pac-main-gym",
+          "date": "2027-01-22",
+          "start": "13:00",
+          "end": "14:30",
+          "location": "PAC Main Gym",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-23-0700-cif-gym-3",
+          "date": "2027-01-23",
+          "start": "07:00",
+          "end": "11:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-23-1830-cif-gym-3",
+          "date": "2027-01-23",
+          "start": "18:30",
+          "end": "00:30",
+          "location": "CIF Gym 3",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-basketball-2027-01-23-2200-pac-main-gym",
+          "date": "2027-01-23",
+          "start": "22:00",
+          "end": "00:30",
+          "location": "PAC Main Gym",
           "status": "scheduled",
           "semester": "Winter 2027"
         }
@@ -9697,6 +10678,24 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-09-1400-field-house-field-b",
+          "date": "2027-01-09",
+          "start": "14:00",
+          "end": "19:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-09-1430-field-house-field-a",
+          "date": "2027-01-09",
+          "start": "14:30",
+          "end": "17:00",
+          "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-10-1800-field-house-field-a",
           "date": "2027-01-10",
           "start": "18:00",
@@ -9706,11 +10705,38 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-10-1800-field-house-field-c",
+          "date": "2027-01-10",
+          "start": "18:00",
+          "end": "22:30",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-11-0600-field-house-field-a",
           "date": "2027-01-11",
           "start": "06:00",
           "end": "16:00",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-11-0600-field-house-field-b",
+          "date": "2027-01-11",
+          "start": "06:00",
+          "end": "16:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-11-0600-field-house-field-c",
+          "date": "2027-01-11",
+          "start": "06:00",
+          "end": "16:00",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9733,11 +10759,38 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-01-12-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-01-11-2300-field-house-field-b",
+          "date": "2027-01-11",
+          "start": "23:00",
+          "end": "00:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-12-0800-field-house-field-a",
           "date": "2027-01-12",
-          "start": "06:00",
+          "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-12-0800-field-house-field-b",
+          "date": "2027-01-12",
+          "start": "08:00",
+          "end": "10:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-12-0800-field-house-field-c",
+          "date": "2027-01-12",
+          "start": "08:00",
+          "end": "10:00",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9751,11 +10804,47 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-12-1300-field-house-field-b",
+          "date": "2027-01-12",
+          "start": "13:00",
+          "end": "17:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-12-1300-field-house-field-c",
+          "date": "2027-01-12",
+          "start": "13:00",
+          "end": "17:30",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-12-1900-field-house-field-a",
           "date": "2027-01-12",
           "start": "19:00",
           "end": "00:30",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-12-2230-field-house-field-b",
+          "date": "2027-01-12",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-12-2230-field-house-field-c",
+          "date": "2027-01-12",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9769,10 +10858,64 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-13-0600-field-house-field-b",
+          "date": "2027-01-13",
+          "start": "06:00",
+          "end": "09:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-13-1400-field-house-field-b",
+          "date": "2027-01-13",
+          "start": "14:00",
+          "end": "19:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-13-1400-field-house-field-c",
+          "date": "2027-01-13",
+          "start": "14:00",
+          "end": "16:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-13-1730-field-house-field-a",
           "date": "2027-01-13",
           "start": "17:30",
           "end": "00:30",
+          "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-13-2100-field-house-field-c",
+          "date": "2027-01-13",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-13-2230-field-house-field-b",
+          "date": "2027-01-13",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-14-0600-field-house-field-a",
+          "date": "2027-01-14",
+          "start": "06:00",
+          "end": "08:00",
           "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -9783,6 +10926,24 @@
           "start": "15:00",
           "end": "17:30",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-14-1500-field-house-field-b",
+          "date": "2027-01-14",
+          "start": "15:00",
+          "end": "17:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-14-1500-field-house-field-c",
+          "date": "2027-01-14",
+          "start": "15:00",
+          "end": "17:30",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9805,11 +10966,38 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-14-2230-field-house-field-b",
+          "date": "2027-01-14",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-15-0600-field-house-field-a",
           "date": "2027-01-15",
           "start": "06:00",
           "end": "15:00",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-15-0600-field-house-field-b",
+          "date": "2027-01-15",
+          "start": "06:00",
+          "end": "15:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-15-0600-field-house-field-c",
+          "date": "2027-01-15",
+          "start": "06:00",
+          "end": "15:00",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9823,11 +11011,92 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-15-1700-field-house-field-b",
+          "date": "2027-01-15",
+          "start": "17:00",
+          "end": "18:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-15-2230-field-house-field-b",
+          "date": "2027-01-15",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-16-0700-field-house-field-a",
           "date": "2027-01-16",
           "start": "07:00",
           "end": "00:30",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-16-0700-field-house-field-b",
+          "date": "2027-01-16",
+          "start": "07:00",
+          "end": "10:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-16-0700-field-house-field-c",
+          "date": "2027-01-16",
+          "start": "07:00",
+          "end": "10:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-16-1130-field-house-field-b",
+          "date": "2027-01-16",
+          "start": "11:30",
+          "end": "13:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-16-1430-field-house-field-b",
+          "date": "2027-01-16",
+          "start": "14:30",
+          "end": "19:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-16-1530-field-house-field-c",
+          "date": "2027-01-16",
+          "start": "15:30",
+          "end": "18:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-16-2200-field-house-field-b",
+          "date": "2027-01-16",
+          "start": "22:00",
+          "end": "00:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-16-2200-field-house-field-c",
+          "date": "2027-01-16",
+          "start": "22:00",
+          "end": "00:30",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9841,6 +11110,15 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-17-0700-field-house-field-b",
+          "date": "2027-01-17",
+          "start": "07:00",
+          "end": "09:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-17-1500-field-house-field-a",
           "date": "2027-01-17",
           "start": "15:00",
@@ -9850,11 +11128,56 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-17-1500-field-house-field-c",
+          "date": "2027-01-17",
+          "start": "15:00",
+          "end": "18:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-17-2100-field-house-field-b",
+          "date": "2027-01-17",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-17-2200-field-house-field-c",
+          "date": "2027-01-17",
+          "start": "22:00",
+          "end": "00:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-18-0600-field-house-field-a",
           "date": "2027-01-18",
           "start": "06:00",
           "end": "16:00",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-18-0600-field-house-field-b",
+          "date": "2027-01-18",
+          "start": "06:00",
+          "end": "16:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-18-0600-field-house-field-c",
+          "date": "2027-01-18",
+          "start": "06:00",
+          "end": "16:00",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9877,11 +11200,47 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-18-2300-field-house-field-b",
+          "date": "2027-01-18",
+          "start": "23:00",
+          "end": "00:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-19-0600-field-house-field-c",
+          "date": "2027-01-19",
+          "start": "06:00",
+          "end": "07:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-19-0800-field-house-field-a",
           "date": "2027-01-19",
           "start": "08:00",
           "end": "10:00",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-19-0800-field-house-field-b",
+          "date": "2027-01-19",
+          "start": "08:00",
+          "end": "10:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-19-0800-field-house-field-c",
+          "date": "2027-01-19",
+          "start": "08:00",
+          "end": "10:00",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9895,11 +11254,47 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-19-1300-field-house-field-b",
+          "date": "2027-01-19",
+          "start": "13:00",
+          "end": "16:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-19-1300-field-house-field-c",
+          "date": "2027-01-19",
+          "start": "13:00",
+          "end": "17:30",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-19-1900-field-house-field-a",
           "date": "2027-01-19",
           "start": "19:00",
           "end": "00:30",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-19-2230-field-house-field-b",
+          "date": "2027-01-19",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-19-2230-field-house-field-c",
+          "date": "2027-01-19",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9913,11 +11308,56 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-20-0600-field-house-field-b",
+          "date": "2027-01-20",
+          "start": "06:00",
+          "end": "09:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-20-0600-field-house-field-c",
+          "date": "2027-01-20",
+          "start": "06:00",
+          "end": "09:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-20-1400-field-house-field-b",
+          "date": "2027-01-20",
+          "start": "14:00",
+          "end": "19:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-20-1400-field-house-field-c",
+          "date": "2027-01-20",
+          "start": "14:00",
+          "end": "16:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-20-1900-field-house-field-a",
           "date": "2027-01-20",
           "start": "19:00",
           "end": "00:30",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-20-2200-field-house-field-c",
+          "date": "2027-01-20",
+          "start": "22:00",
+          "end": "00:30",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9931,11 +11371,47 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-21-0730-field-house-field-c",
+          "date": "2027-01-21",
+          "start": "07:30",
+          "end": "09:00",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-21-0800-field-house-field-b",
+          "date": "2027-01-21",
+          "start": "08:00",
+          "end": "09:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-21-1200-field-house-field-a",
           "date": "2027-01-21",
           "start": "12:00",
           "end": "17:30",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-21-1200-field-house-field-b",
+          "date": "2027-01-21",
+          "start": "12:00",
+          "end": "17:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-21-1200-field-house-field-c",
+          "date": "2027-01-21",
+          "start": "12:00",
+          "end": "17:30",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9958,11 +11434,47 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-field-house-2027-01-21-2230-field-house-field-b",
+          "date": "2027-01-21",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-21-2230-field-house-field-c",
+          "date": "2027-01-21",
+          "start": "22:30",
+          "end": "00:30",
+          "location": "Field House Field C",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-field-house-2027-01-22-0600-field-house-field-a",
           "date": "2027-01-22",
           "start": "06:00",
           "end": "15:00",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-22-0600-field-house-field-b",
+          "date": "2027-01-22",
+          "start": "06:00",
+          "end": "15:00",
+          "location": "Field House Field B",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-22-0600-field-house-field-c",
+          "date": "2027-01-22",
+          "start": "06:00",
+          "end": "15:00",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -9981,6 +11493,15 @@
           "start": "18:00",
           "end": "00:00",
           "location": "Field House Field A",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-field-house-2027-01-23-2200-field-house-field-c",
+          "date": "2027-01-23",
+          "start": "22:00",
+          "end": "00:30",
+          "location": "Field House Field C",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -11254,9 +12775,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-03-27-0700-field-house-field-a",
+          "id": "open-rec-field-house-2027-03-27-0900-field-house-field-a",
           "date": "2027-03-27",
-          "start": "07:00",
+          "start": "09:00",
           "end": "11:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -12767,6 +14288,105 @@
           "date": "2027-01-04",
           "start": "19:00",
           "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-06-0600-cif-gym-2",
+          "date": "2027-01-06",
+          "start": "06:00",
+          "end": "12:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-06-1300-cif-gym-2",
+          "date": "2027-01-06",
+          "start": "13:00",
+          "end": "17:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-06-1900-cif-gym-2",
+          "date": "2027-01-06",
+          "start": "19:00",
+          "end": "22:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-11-1330-cif-gym-2",
+          "date": "2027-01-11",
+          "start": "13:30",
+          "end": "17:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-11-2100-cif-gym-2",
+          "date": "2027-01-11",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-13-0600-cif-gym-2",
+          "date": "2027-01-13",
+          "start": "06:00",
+          "end": "12:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-13-1300-cif-gym-2",
+          "date": "2027-01-13",
+          "start": "13:00",
+          "end": "17:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-13-2100-cif-gym-2",
+          "date": "2027-01-13",
+          "start": "21:00",
+          "end": "00:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-18-0600-cif-gym-2",
+          "date": "2027-01-18",
+          "start": "06:00",
+          "end": "17:30",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-20-0600-cif-gym-2",
+          "date": "2027-01-20",
+          "start": "06:00",
+          "end": "12:00",
+          "location": "CIF Gym 2",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-pickleball-2027-01-20-1300-cif-gym-2",
+          "date": "2027-01-20",
+          "start": "13:00",
+          "end": "17:30",
           "location": "CIF Gym 2",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -17533,6 +19153,24 @@
           "semester": "Fall 2026"
         },
         {
+          "id": "open-rec-volleyball-2027-01-04-0600-cif-gym-1",
+          "date": "2027-01-04",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-05-0600-cif-gym-1",
+          "date": "2027-01-05",
+          "start": "06:00",
+          "end": "22:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-volleyball-2027-01-06-0600-cif-gym-1",
           "date": "2027-01-06",
           "start": "06:00",
@@ -17542,10 +19180,172 @@
           "semester": "Winter 2027"
         },
         {
+          "id": "open-rec-volleyball-2027-01-07-0600-cif-gym-1",
+          "date": "2027-01-07",
+          "start": "06:00",
+          "end": "18:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
           "id": "open-rec-volleyball-2027-01-08-0900-cif-gym-1",
           "date": "2027-01-08",
           "start": "09:00",
           "end": "10:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-11-1330-cif-gym-1",
+          "date": "2027-01-11",
+          "start": "13:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-12-0600-cif-gym-1",
+          "date": "2027-01-12",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-13-0600-cif-gym-1",
+          "date": "2027-01-13",
+          "start": "06:00",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-14-0600-cif-gym-1",
+          "date": "2027-01-14",
+          "start": "06:00",
+          "end": "11:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-14-1630-cif-gym-1",
+          "date": "2027-01-14",
+          "start": "16:30",
+          "end": "17:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-14-1930-cif-gym-1",
+          "date": "2027-01-14",
+          "start": "19:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-15-0900-cif-gym-1",
+          "date": "2027-01-15",
+          "start": "09:00",
+          "end": "15:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-15-2100-cif-gym-1",
+          "date": "2027-01-15",
+          "start": "21:00",
+          "end": "00:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-16-1830-cif-gym-1",
+          "date": "2027-01-16",
+          "start": "18:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-18-0600-cif-gym-1",
+          "date": "2027-01-18",
+          "start": "06:00",
+          "end": "21:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-19-0600-cif-gym-1",
+          "date": "2027-01-19",
+          "start": "06:00",
+          "end": "16:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-19-1930-cif-gym-1",
+          "date": "2027-01-19",
+          "start": "19:30",
+          "end": "00:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-20-0600-cif-gym-1",
+          "date": "2027-01-20",
+          "start": "06:00",
+          "end": "21:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-21-0600-cif-gym-1",
+          "date": "2027-01-21",
+          "start": "06:00",
+          "end": "20:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-22-0900-cif-gym-1",
+          "date": "2027-01-22",
+          "start": "09:00",
+          "end": "14:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-23-0700-cif-gym-1",
+          "date": "2027-01-23",
+          "start": "07:00",
+          "end": "17:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-23-2000-cif-gym-1",
+          "date": "2027-01-23",
+          "start": "20:00",
+          "end": "21:00",
           "location": "CIF Gym 1",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -19708,9 +21508,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-warrior-zone-2027-03-27-0700",
+          "id": "open-rec-warrior-zone-2027-03-27-0900",
           "date": "2027-03-27",
-          "start": "07:00",
+          "start": "09:00",
           "end": "17:30",
           "location": "Warrior Zone",
           "status": "scheduled",
@@ -21592,9 +23392,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "pac-fitness-centre-hours-2027-03-27-0700",
+          "id": "pac-fitness-centre-hours-2027-03-27-0900",
           "date": "2027-03-27",
-          "start": "07:00",
+          "start": "09:00",
           "end": "17:30",
           "location": "PAC Fitness Centre",
           "status": "scheduled",
