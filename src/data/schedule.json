@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:02:25.990Z",
+  "generatedAt": "2026-12-21T15:29:14.412Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -4681,7 +4681,7 @@
           "id": "open-rec-badminton-2027-01-14-0600-cif-gym-2",
           "date": "2027-01-14",
           "start": "06:00",
-          "end": "11:30",
+          "end": "13:30",
           "location": "CIF Gym 2",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -4723,9 +4723,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-badminton-2027-01-15-1400-pac-small-gym",
+          "id": "open-rec-badminton-2027-01-15-1000-pac-small-gym",
           "date": "2027-01-15",
-          "start": "14:00",
+          "start": "10:00",
           "end": "18:00",
           "location": "PAC Small Gym",
           "status": "scheduled",
@@ -12091,18 +12091,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-02-22-0600-field-house-field-a",
+          "id": "open-rec-field-house-2027-02-22-1300-field-house-field-a",
           "date": "2027-02-22",
-          "start": "06:00",
-          "end": "07:00",
-          "location": "Field House Field A",
-          "status": "scheduled",
-          "semester": "Winter 2027"
-        },
-        {
-          "id": "open-rec-field-house-2027-02-22-0900-field-house-field-a",
-          "date": "2027-02-22",
-          "start": "09:00",
+          "start": "13:00",
           "end": "16:00",
           "location": "Field House Field A",
           "status": "scheduled",
@@ -12123,15 +12114,6 @@
           "start": "22:00",
           "end": "00:30",
           "location": "Field House Field B",
-          "status": "scheduled",
-          "semester": "Winter 2027"
-        },
-        {
-          "id": "open-rec-field-house-2027-02-23-0800-field-house-field-a",
-          "date": "2027-02-23",
-          "start": "08:00",
-          "end": "10:00",
-          "location": "Field House Field A",
           "status": "scheduled",
           "semester": "Winter 2027"
         },
@@ -19234,9 +19216,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-volleyball-2027-01-14-1630-cif-gym-1",
+          "id": "open-rec-volleyball-2027-01-14-1430-cif-gym-1",
           "date": "2027-01-14",
-          "start": "16:30",
+          "start": "14:30",
           "end": "17:30",
           "location": "CIF Gym 1",
           "status": "scheduled",
