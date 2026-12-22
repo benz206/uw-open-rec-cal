@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:40:03.207Z",
+  "generatedAt": "2026-12-22T23:11:16.749Z",
   "timezone": "America/Toronto",
   "programs": [
     {
@@ -4564,7 +4564,7 @@
           "id": "open-rec-badminton-2027-01-07-0600-cif-gym-2",
           "date": "2027-01-07",
           "start": "06:00",
-          "end": "17:30",
+          "end": "15:00",
           "location": "CIF Gym 2",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -4870,7 +4870,7 @@
           "id": "open-rec-badminton-2027-01-21-0600-cif-gym-2",
           "date": "2027-01-21",
           "start": "06:00",
-          "end": "17:00",
+          "end": "15:00",
           "location": "CIF Gym 2",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -7231,6 +7231,15 @@
           "id": "open-rec-basketball-2026-12-22-1230-cif-gym-1",
           "date": "2026-12-22",
           "start": "12:30",
+          "end": "19:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-basketball-2026-12-22-2230-cif-gym-1",
+          "date": "2026-12-22",
+          "start": "22:30",
           "end": "00:30",
           "location": "CIF Gym 1",
           "status": "scheduled",
@@ -11221,7 +11230,7 @@
           "id": "open-rec-field-house-2027-01-16-0700-field-house-field-b",
           "date": "2027-01-16",
           "start": "07:00",
-          "end": "10:00",
+          "end": "09:00",
           "location": "Field House Field B",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -11308,9 +11317,9 @@
           "semester": "Winter 2027"
         },
         {
-          "id": "open-rec-field-house-2027-01-17-1500-field-house-field-c",
+          "id": "open-rec-field-house-2027-01-17-1700-field-house-field-c",
           "date": "2027-01-17",
-          "start": "15:00",
+          "start": "17:00",
           "end": "18:00",
           "location": "Field House Field C",
           "status": "scheduled",
@@ -19354,7 +19363,7 @@
           "id": "open-rec-volleyball-2027-01-07-0600-cif-gym-1",
           "date": "2027-01-07",
           "start": "06:00",
-          "end": "18:00",
+          "end": "15:00",
           "location": "CIF Gym 1",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -19372,6 +19381,15 @@
           "id": "open-rec-volleyball-2027-01-11-1330-cif-gym-1",
           "date": "2027-01-11",
           "start": "13:30",
+          "end": "15:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-11-1730-cif-gym-1",
+          "date": "2027-01-11",
+          "start": "17:30",
           "end": "00:30",
           "location": "CIF Gym 1",
           "status": "scheduled",
@@ -19453,6 +19471,15 @@
           "id": "open-rec-volleyball-2027-01-18-0600-cif-gym-1",
           "date": "2027-01-18",
           "start": "06:00",
+          "end": "15:30",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-18-1730-cif-gym-1",
+          "date": "2027-01-18",
+          "start": "17:30",
           "end": "21:00",
           "location": "CIF Gym 1",
           "status": "scheduled",
@@ -19489,7 +19516,16 @@
           "id": "open-rec-volleyball-2027-01-21-0600-cif-gym-1",
           "date": "2027-01-21",
           "start": "06:00",
-          "end": "20:30",
+          "end": "15:00",
+          "location": "CIF Gym 1",
+          "status": "scheduled",
+          "semester": "Winter 2027"
+        },
+        {
+          "id": "open-rec-volleyball-2027-01-21-1730-cif-gym-1",
+          "date": "2027-01-21",
+          "start": "17:30",
+          "end": "21:00",
           "location": "CIF Gym 1",
           "status": "scheduled",
           "semester": "Winter 2027"
@@ -20999,6 +21035,15 @@
           "date": "2026-12-09",
           "start": "06:00",
           "end": "00:30",
+          "location": "Warrior Zone",
+          "status": "scheduled",
+          "semester": "Fall 2026"
+        },
+        {
+          "id": "open-rec-warrior-zone-2026-12-22-1530",
+          "date": "2026-12-22",
+          "start": "15:30",
+          "end": "00:00",
           "location": "Warrior Zone",
           "status": "scheduled",
           "semester": "Fall 2026"
